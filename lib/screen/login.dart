@@ -126,7 +126,7 @@ class _MyLoginState extends State<MyLogin> with TickerProviderStateMixin {
                 children: [
                   // LOGO
                   Image.asset(
-                    'assets/images/splash3.png',
+                    'assets/images/cyber.png',
                     width: 90,
                     height: 90,
                   ),

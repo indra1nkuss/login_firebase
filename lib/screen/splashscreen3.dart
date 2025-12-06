@@ -33,7 +33,7 @@ class _SplashScreen3State extends State<SplashScreen3> {
           children: [
             // Ganti gambar sesuai asset yang dimiliki
             Image.asset(
-              'assets/images/logo_energi2.jpg',
+              'assets/images/logo_energi2.png',
               width: 150,
               height: 150,
               fit: BoxFit.cover,
