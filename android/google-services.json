@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "337412334989",
+    "project_id": "energ1",
+    "storage_bucket": "energ1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:337412334989:android:fb59013e1ec6a89b8cc9c4",
+        "android_client_info": {
+          "package_name": "com.example.sistem_monitoring"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCew2Vs5lSpIK0ltpbE3CA2eIZ-bDdPJ8U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
