@@ -29,10 +29,10 @@ class _SplashScreen2State extends State<SplashScreen2> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Image.asset('assets/images/splash2.png', width: 150, height: 150),
+            Image.asset('assets/images/logo_energi1.jpg', width: 150, height: 150),
             const SizedBox(height: 20),
             const Text(
-              'Get Ready for Firebase Login!',
+              'Mulai Dengan Bismillah!',
               style: TextStyle(
                   color: Colors.white,
                   fontSize: 24,

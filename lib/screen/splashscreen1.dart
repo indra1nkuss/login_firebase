@@ -29,10 +29,10 @@ class _SplashScreen1State extends State<SplashScreen1> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Image.asset('assets/images/splash1.png', width: 150, height: 150),
+            Image.asset('assets/images/logo_energi.jpg', width: 150, height: 150),
             const SizedBox(height: 20),
             const Text(
-              'Welcome to Flutter App!',
+              'Welcome to 1nkus Store!',
               style: TextStyle(
                   color: Colors.white,
                   fontSize: 24,

@@ -33,7 +33,7 @@ class _SplashScreen3State extends State<SplashScreen3> {
           children: [
             // Ganti gambar sesuai asset yang dimiliki
             Image.asset(
-              'assets/images/splash3.png',
+              'assets/images/logo_energi2.jpg',
               width: 150,
               height: 150,
               fit: BoxFit.cover,
@@ -49,7 +49,7 @@ class _SplashScreen3State extends State<SplashScreen3> {
             ),
             const SizedBox(height: 10),
             const Text(
-              'Your Firebase Auth starts here',
+              'Bersiap Masuk Ke Login',
               style: TextStyle(
                 color: Colors.white70,
                 fontSize: 16,
